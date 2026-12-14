@@ -7,6 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [Unreleased]
+
+### Added
+* **Veil Design System**: Added `VeilBrand`, `VeilTheme` tokens, and `test/components_test.dart` UI component test suite.
+* **Backend Test Suite**: Added `server/test_backend.py` covering backend socket protocol and security checks.
+
+### Changed
+* **Security & Cryptography Hardening**: Hardened AES-256-GCM routines, randomized LSB steganography, TCP relay server (`server/server.py`), and media server (`server/media_server.py`) validation.
+* **Database Consolidation**: Consolidated `DatabaseService` into `lib/services/database_service.dart` and removed the duplicate root service file.
+
+### Fixed
+* **Lifecycle & Memory**: Resolved voice-recording stream subscription leaks and modal overlay lifecycle issues in 1:1 and group chat screens.
+* **Documentation**: Fixed backend unit test command path in `README.md` (`server/test_backend.py`).
+
+---
+
 ## [1.0.0] - 2026-11-08
 
 ### Added

@@ -239,12 +239,17 @@ The compiled package will be located at:
 
 ### Backend Unit Tests
 ```bash
-python -m unittest scratch/test_backend.py
+python -m unittest server/test_backend.py
 ```
 
-### Flutter & Cryptography Tests
+### Flutter, Cryptography & UI Component Tests
+```bash
+flutter test
+```
+Or run an individual suite:
 ```bash
 flutter test test/crypto_stego_test.dart
+flutter test test/components_test.dart
 ```
 
 ### Static Analysis
